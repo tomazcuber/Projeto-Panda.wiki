@@ -1,0 +1,1 @@
+Essa wiki é o espaço que reúne todas as decisões de design relativas ao projeto de criação de jogos do PANDA.

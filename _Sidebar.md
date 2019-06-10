@@ -15,6 +15,8 @@
     * ... 
 * Objetivo 
 * Level
+* Grid 
+* Tile
 
 **Fluxo de Jogo**
 * Tutorial 

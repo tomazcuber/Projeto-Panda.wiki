@@ -10,7 +10,8 @@
 **Elementos**
 * _Avatar_
 * Peças
-    * * 
+    * A
+ 
 * Objetivo 
 * Level
 

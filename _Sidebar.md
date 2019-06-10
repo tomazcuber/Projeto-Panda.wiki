@@ -9,6 +9,7 @@
 
 **Elementos**
 * _Avatar_
+* Inventário
 * Peças
     * Ortogonais
     * ... 
@@ -22,3 +23,13 @@
 * ...
 
 **Estética**
+* Formulário 
+
+**Interface de Usuário**
+* Menu Principal
+* Seleção de Fase
+* Menu de Opções 
+* Interface do Level 
+    * Executar
+    * Reiniciar
+    * Inventário

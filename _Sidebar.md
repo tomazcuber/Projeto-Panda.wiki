@@ -4,7 +4,7 @@
 
 **Apresentação**
 
-* High Concept
+* [High Concept](https://github.com/tomazcuber/Projeto-Panda/wiki/High-Concept)
 * Referências
 
 **Elementos**

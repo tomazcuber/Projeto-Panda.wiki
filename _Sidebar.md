@@ -10,7 +10,7 @@
 
 **Elementos**
 * [_Avatar_](https://github.com/tomazcuber/Projeto-Panda/wiki/Avatar)
-* Inventário
+* [Inventário](https://github.com/tomazcuber/Projeto-Panda/wiki/Invent%C3%A1rio)
 * Peças
     * Ortogonais
     * ... 

@@ -1,15 +1,15 @@
-# [Home](https://github.com/tomazcuber/Projeto-Panda/wiki)
+[Home](https://github.com/tomazcuber/Projeto-Panda/wiki)
 
-## Jogo 1 - Planejamento
+# Jogo 1 - Planejamento
 
-### Apresentação
+**Apresentação**
 * High Concept
 * Referências
-### Elementos
+**Elementos**
 * _Avatar_
 * Peças
 * Objetivo 
 * Level
-### Fluxo de Jogo
+**Fluxo de Jogo**
 
-### Estética
+**Estética**

@@ -8,7 +8,7 @@
 * Referências
 
 **Elementos**
-* _Avatar_
+* [_Avatar_](https://github.com/tomazcuber/Projeto-Panda/wiki/Avatar)
 * Inventário
 * Peças
     * Ortogonais

@@ -3,7 +3,8 @@
 ## Jogo 1 - Planejamento
 
 ### Apresentação
-
+* High Concept
+* Referências
 ### Elementos
 * _Avatar_
 * Peças
